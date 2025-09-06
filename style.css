@@ -1,0 +1,103 @@
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0; padding: 0;
+  background: linear-gradient(to right, #f4f4f9, #e0eafc);
+  color: #333;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  animation: slideDown 1s ease-in-out;
+}
+
+nav ul { list-style: none; padding: 0; }
+nav ul li { display: inline; margin: 0 15px; }
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+nav ul li a:hover { color: #ff9800; transform: scale(1.1); }
+
+h1, h2, h3 { text-align: center; color: #444; animation: fadeInUp 1.2s ease-in-out; }
+.highlight { color: #ff9800; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ff9800;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.3s;
+}
+.btn:hover { background: #e68900; transform: scale(1.05); }
+
+/* Forms */
+form {
+  width: 60%;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  animation: fadeInUp 1.5s ease-in-out;
+}
+form input, form textarea, form button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+form input:focus, form textarea:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 6px #ff9800;
+}
+form button {
+  background: #222; color: #fff;
+  border: none; cursor: pointer;
+}
+form button:hover { background: #ff9800; transform: scale(1.05); }
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.gallery img {
+  width: 220px; border-radius: 12px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.gallery img:hover {
+  transform: scale(1.15);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Contact */
+.contact { text-align: center; }
+
+/* Footer */
+footer {
+  background: #222; color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideDown { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes fadeInUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
